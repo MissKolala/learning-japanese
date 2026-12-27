@@ -6,7 +6,7 @@ Aplicación en español para aprender japonés paso a paso.
 
 ```sh
 npm install
-npm run dev      # development server (http://localhost:5173/learning/)
+npm run dev      # development server (http://localhost:5173/learning-japanese/)
 npm run test     # tests
 npm run lint     # lint
 npm run build    # production build in dist/
