@@ -1,4 +1,3 @@
-/** Returns a shuffled copy (Fisher-Yates). Pass `random` to make it deterministic in tests. */
 export function shuffle<T>(items: readonly T[], random: () => number = Math.random): T[] {
   const result = [...items]
   for (let i = result.length - 1; i > 0; i--) {
