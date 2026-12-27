@@ -1,0 +1,16 @@
+export default [
+  { id: 'introduction', type: 'grammar-lesson', title: { es: 'Introducción' } },
+  { id: 'introduction-study', type: 'vocabulary-study', title: { es: 'Vocabulario: introducción' }, wordSetId: 'introduction' },
+  { id: 'introduction-match', type: 'vocabulary-match', title: { es: 'Relacionar: introducción' }, wordSetId: 'introduction' },
+  { id: 'introduction-write', type: 'vocabulary-write', title: { es: 'Escritura: introducción' }, wordSetId: 'introduction' },
+  //{ id: 'introduction-phrases', type: 'grammar-phrases', title: { es: 'Formar frases: presentaciones' }, sentenceSetId: 'introduction-sentences' },
+  { id: 'greetings', type: 'grammar-lesson', title: { es: 'Saludos' } },
+  { id: 'greetings-study', type: 'vocabulary-study', title: { es: 'Vocabulario: saludos' }, wordSetId: 'greetings' },
+  { id: 'greetings-match', type: 'vocabulary-match', title: { es: 'Relacionar: saludos' }, wordSetId: 'greetings' },
+  { id: 'greetings-write', type: 'vocabulary-write', title: { es: 'Escritura: saludos' }, wordSetId: 'greetings' },
+  //{ id: 'verbs-basic', type: 'grammar-verbs', title: { es: 'Conjugar verbos: formas básicas' }, verbSetIds: ['first-verbs'], forms: ['polite-present', 'polite-negative', 'polite-past', 'polite-past-negative', 'present', 'negative', 'past', 'past-negative'], questionCount: 10 },
+  { id: 'farewells', type: 'grammar-lesson', title: { es: 'Despedidas' } },
+  { id: 'farewells-study', type: 'vocabulary-study', title: { es: 'Vocabulario: despedidas' }, wordSetId: 'farewells' },
+  { id: 'farewells-match', type: 'vocabulary-match', title: { es: 'Relacionar: despedidas' }, wordSetId: 'farewells' },
+  { id: 'farewells-write', type: 'vocabulary-write', title: { es: 'Escritura: despedidas' }, wordSetId: 'farewells' },
+] satisfies CourseEntry[]
