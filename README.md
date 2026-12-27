@@ -1,6 +1,6 @@
 # Aprende Japonés
 
-Aplicación en español para aprender japonés paso a paso.
+Aplicación en español para aprender japonés paso a paso. Visita https://misskolala.github.io/learning-japanese/course para usar la app. Puedes instalarla en tu móvil desde el navegador, pero requiere conexión para ser usada.
 
 ## Scripts
 
