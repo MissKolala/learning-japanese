@@ -38,7 +38,7 @@ Finalmente, para las últimas horas de la tarde y para la noche se utiliza `こ�
 
 Si te fijas en cómo están escritos `こんにちは` y `こんばんは`, verás que utilizan el carácter `は`. Sin embargo, se leen `konnichiwa` y `konbanwa` respectivamente.
 
-Eso es porque ese `は` final es una partícula. Veremos las partículas más adelante. Por ahora sólo tienes que saber que la partícula `は` sirve para marcar el tema de la frase. Aunque normalmente se lee como `ha`, cuando se usa como partícula se lee como `wa`.
+Eso es porque ese `は` final es una partícula. Veremos las partículas más adelante. Por ahora solo tienes que saber que la partícula `は` sirve para marcar el tema de la frase. Aunque normalmente se lee como `ha`, cuando se usa como partícula se lee como `wa`.
 
 Para más detalle, en esos saludos lo que sucede es que son versiones abreviadas de frases más largas. Por ejemplo, estas son algunas formas largas de ambos:
 

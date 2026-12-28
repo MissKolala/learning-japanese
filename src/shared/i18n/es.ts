@@ -19,7 +19,7 @@ export const es = {
     backToList: 'Volver a gramática',
   },
   vocabulary: {
-    intro: 'Aprende grupos de palabras organizados por nivel y categoría. Nota: esta sección está en desarrollo. Última actualización: 27/12/2026.',
+    intro: 'Aprende grupos de palabras organizados por nivel y categoría. Nota: esta sección está en desarrollo. Última actualización: 28/12/2026.',
     backToList: 'Volver a vocabulario',
     backToGroup: 'Volver al grupo',
     learnedCount: (learned: number, total: number) => `${learned}/${total}`,
@@ -35,7 +35,7 @@ export const es = {
     notFoundBody: 'Puede que el enlace no sea correcto o que el grupo ya no exista.',
   },
   course: {
-    intro: 'Aprende japonés paso a paso con lecciones de gramática y vocabulario. Nota: esta sección está en desarrollo. Última actualización: 27/12/2026.',
+    intro: 'Aprende japonés paso a paso con lecciones de gramática y vocabulario. Nota: esta sección está en desarrollo. Última actualización: 28/12/2026.',
     entryTypes: {
       'grammar-lesson': 'Lección',
       'vocabulary-study': 'Estudio de vocabulario',
