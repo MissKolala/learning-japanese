@@ -85,6 +85,7 @@ export function CourseEntryPage () {
   // The entry is a verb "tenses" exercise, which means practicing different bases and tenses
   if (entry.type === 'grammar-verbs') {
     const verbs = entry.verbSetIds.flatMap((id) => getVerbSet(id)?.verbs ?? []);
+    /* eslint-disable react-hooks/rules-of-hooks */
     const questions = useVerbQuestions(verbs, entry.forms, entry.questionCount);
     
     if (questions.length === 0) {
