@@ -6,7 +6,7 @@ Esta aplicación ha sido creada para servir de experimento de programación, per
 
 Si abres esta aplicación desde un móvil, podrás añadirla a tu página de inicio y funcionará muy parecido a cualquier app de la Play Store. Pero sigue siendo una web. Los datos de tus avances se guardarán en tu navegador, sin asociarse a ningún usuario.
 
-Antes de nada, algunos detalles sobre el nivel y la estructura de este curso.
+Esta introducción es un poco larga comparada con las lecciones normales. Puedes saltártela si quieres, pero igual te interesa alguna cosa.
 
 ## El nivel del curso
 
@@ -26,8 +26,11 @@ Cada lección del curso se completa al realizarla, pero también puedes marcarla
 
 A medida que avances, también aparecerán nuevos tipos de ejercicios de práctica. Cuando llegue ese momento, explicaré cómo funcionan si no resultan claros.
 
-> Complementar la escritura
-> Personalmente, para el estudio de la escritura yo utilizo Kanji Study. Es una app de Android con todos los caracteres, corrección de errores y orden en los trazos, estudio guiado.. pero es de pago y faltan traducciones al español. Si te lo planteas, puedes esperar a que esté en oferta. Quizá tenga hiragana y katakana gratuitos. Las aplicaciones de escritura son difíciles de crear, por eso este curso, siendo gratuito, sólo te permite practicar la escritura de forma libre, quedando en tus manos corregir lo que hayas escrito.
+## Sobre la escritura
+
+Aunque hay algunos ejercicios que permiten practicar la escritura, esta app no tiene detección de trazos. Esto es así porque la corrección de kanji debe tener en cuenta la posición de cada trazo y el orden, lo cual no es fácil de implementar.
+
+Si te interesa, la app que yo utilizo para aprender kanji se llama "Kanji Study", pero es de pago. Y, aunque las traducciones de los significados de los caracteres están en español, el diccionario está en inglés. Cuenta con miles de caracteres, incluye kana, corrección de errores y orden en los trazos, etc. Creo que el estudio de kana y los primeros 80 kanji es gratuito. Si luego te gusta, de vez en cuando salen ofertas del 33%, por lo menos para el Black Friday y Navidad.
 
 ## Otras secciones
 

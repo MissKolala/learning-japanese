@@ -1,52 +1,69 @@
 import { useRef, useState, type ChangeEvent } from 'react'
-import { backupFileName, createBackup, parseBackup, useProgressCounts, useProgressStore } from '../../shared/db'
+import { useProgressCounts, useProgressStore } from '../../shared/db'
 import { t } from '../../shared/i18n'
 import { Button, Card, PageHeader } from '../../shared/ui'
+import { backupFileName, createBackup, parseBackup } from '../../shared/db/backup'
 
 type Message = { kind: 'success' | 'error'; text: string }
 
-function downloadJson(data: unknown, fileName: string) {
-  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
-  const url = URL.createObjectURL(blob)
-  const link = document.createElement('a')
-  link.href = url
-  link.download = fileName
-  link.click()
-  URL.revokeObjectURL(url)
-}
-
-export function DataPage() {
+// Renders the Data page to export/import data so users can switch devices/browsers 
+export function DataPage () {
   const counts = useProgressCounts()
   const fileInput = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<Message | null>(null)
 
-  function exportBackup() {
-    downloadJson(createBackup(useProgressStore.getState().getSnapshot()), backupFileName())
-    setMessage({ kind: 'success', text: t.data.downloaded })
+  // Exports the user's progress as a JSON
+  function exportBackup () {
+    const data = createBackup(useProgressStore.getState().getSnapshot());
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+
+    link.href = url;
+    link.download = backupFileName();
+    link.click();
+
+    URL.revokeObjectURL(url);
+    setMessage({ kind: 'success', text: t.data.downloaded });
   }
 
-  async function importBackup(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.target.files?.[0]
-    event.target.value = '' // allow choosing the same file again
-    if (!file) return
+  // Imports a JSON to set the user's progress
+  async function importBackup (event: ChangeEvent<HTMLInputElement>) {
+    const file = event.target.files?.[0];
+    let text: string;
+    event.target.value = '';
+  
+    // No file got uploaded, do nothing
+    if (!file) {
+      return;
+    }
 
-    let text: string
+    // Gets content from the file, if possible
     try {
-      text = await file.text()
+      text = await file.text();
     } catch {
-      setMessage({ kind: 'error', text: t.data.errors.unreadable })
-      return
+      setMessage({ kind: 'error', text: t.data.errors.unreadable });
+      return;
     }
-    const result = parseBackup(text)
+  
+    // Parses the contents of the file and handles any potential errors
+    const result = parseBackup(text);
+  
     if (!result.ok) {
-      setMessage({ kind: 'error', text: t.data.errors[result.reason] })
-      return
+      setMessage({ kind: 'error', text: t.data.errors[result.reason] });
+      return;
     }
-    if (!window.confirm(t.data.confirmReplace)) return
-    useProgressStore.getState().replaceProgress(result.progress)
-    setMessage({ kind: 'success', text: t.data.imported })
+  
+    if (!window.confirm(t.data.confirmReplace)) {
+      return;
+    }
+  
+    // If everything went correctly, update the user's progress with whatever was on the file
+    useProgressStore.getState().replaceProgress(result.progress);
+    setMessage({ kind: 'success', text: t.data.imported });
   }
 
+  // Renders the page
   return (
     <>
       <PageHeader title={t.data.title} description={t.data.intro} />
@@ -78,6 +95,7 @@ export function DataPage() {
               data-testid="backup-file"
             />
           </div>
+
           {message && (
             <p
               role={message.kind === 'error' ? 'alert' : 'status'}
@@ -91,5 +109,5 @@ export function DataPage() {
         </Card>
       </div>
     </>
-  )
+  );
 }
